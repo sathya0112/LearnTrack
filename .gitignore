@@ -1,0 +1,20 @@
+# Compiled class files
+bin/
+*.class
+
+# Reference/internal f
+file.md
+idea.md
+PROJECT_SUMMARY.md
+DESIGN_NOTES.md
+
+# Scripts (optional - can remove this line if you want to keep them)
+*.sh
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
