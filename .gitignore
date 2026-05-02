@@ -2,7 +2,7 @@
 bin/
 *.class
 
-# Reference/internal f
+# Reference/internal files
 file.md
 idea.md
 PROJECT_SUMMARY.md
